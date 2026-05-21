@@ -1,0 +1,8 @@
+{
+  "name": "تُرجُمانٌ - مساعد الترجمة الذكي",
+  "description": "نظام ترجمة ذكي للأدب والكتب المتنوعة مدعوم بالذكاء الاصطناعي، يربط اللغات ويبني الجسور المعرفية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
